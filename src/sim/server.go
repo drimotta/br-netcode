@@ -172,9 +172,9 @@ type Server struct {
 	ingressScratch []IncomingInput
 	lateInputs     []IncomingInput
 	currentInputs  map[protocol.PlayerID]protocol.InputCmd
-	corrections   []protocol.CorrectionHint
-	aoiLists      [][]protocol.PlayerID
-	snapshots     []protocol.Snapshot
+	corrections    []protocol.CorrectionHint
+	aoiLists       [][]protocol.PlayerID
+	snapshots      []protocol.Snapshot
 }
 
 // NewServer creates a Server with the provided configuration.

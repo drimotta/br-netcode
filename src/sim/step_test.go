@@ -45,9 +45,9 @@ func TestStepAccelerationFrictionAndSpeedCaps(t *testing.T) {
 	dt := float32(1.0 / 30.0)
 
 	cases := []struct {
-		name      string
-		cmd       protocol.InputCmd
-		wantSpeed float32
+		name       string
+		cmd        protocol.InputCmd
+		wantSpeed  float32
 		wantStance protocol.Stance
 	}{
 		{
